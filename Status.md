@@ -1,2 +1,2 @@
-* [![Build Status](https://img.shields.io/travis/sandialabs/samlab/master.svg)](https://travis-ci.org/sandialabs/samlab/branches)
-* [![Coverage Status](https://coveralls.io/repos/github/sandialabs/samlab/badge.svg)](https://coveralls.io/github/sandialabs/samlab)
+[![Build Status](https://img.shields.io/travis/sandialabs/samlab/master.svg)](https://travis-ci.org/sandialabs/samlab/branches)<br/>
+[![Coverage Status](https://coveralls.io/repos/github/sandialabs/samlab/badge.svg)](https://coveralls.io/github/sandialabs/samlab)
