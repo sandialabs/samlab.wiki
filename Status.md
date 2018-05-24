@@ -1,0 +1,2 @@
+* [![Build Status](https://img.shields.io/travis/sandialabs/samlab/master.svg)](https://travis-ci.org/sandialabs/samlab/branches)
+* [![Coverage](https://img.shields.io/coveralls/sandialabs/samlab)](https://coveralls.io/r/sandialabs/samlab?branch=master)
