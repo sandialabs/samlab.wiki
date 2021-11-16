@@ -1,1 +1,1 @@
-`$ release-checklist Samlab sandialabs/samlab samba <rel-version> <next-version>`
+`$ release-checklist Samlab sandialabs/samlab samlab <rel-version> <next-version>`
